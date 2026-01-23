@@ -1,0 +1,14 @@
+path:  data/mydata # dataset root dir
+train: ./train.txt # train images (relative to 'path') 128 images
+val: ./val.txt # val images (relative to 'path') 128 images
+
+names:
+  0: knob
+  1: Dashboard
+  2: pilot lamp
+  3: lock
+  4: key
+  5: handle
+  6: socket
+  7: small knob
+  8: button

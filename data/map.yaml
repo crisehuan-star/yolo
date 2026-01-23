@@ -1,0 +1,11 @@
+train: E:\label\train.txt
+val: E:\label\val.txt
+test: E:\label\test.txt
+
+names:
+  0: knob
+  1: Dashboard
+  2: pilot lamp
+  3: lock
+  4: key
+
